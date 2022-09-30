@@ -1,0 +1,9 @@
+## Capability for Android App
+```
+{
+  "platformName": "Android",
+  "app": "path to APK file",
+  "deviceName": "id/name",
+  "automationName": "UiAutomator2"
+}
+```
