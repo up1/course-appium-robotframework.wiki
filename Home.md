@@ -10,3 +10,4 @@
 
 ## Reference websites
 * https://mailosaur.com/
+* https://github.com/Genymobile/scrcpy
