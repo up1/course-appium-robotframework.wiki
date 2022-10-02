@@ -19,6 +19,11 @@ Example for Android
 }
 ```
 
+List of devices
+```
+$adb devices
+```
+
 ## Write test scirpt with Robot framework
 * [Install Python 3.x](https://www.python.org/)
 * [Robot framework](https://robotframework.org/)
@@ -32,6 +37,7 @@ Example for Android
   * Waiting for element
 * [Robot framework User Guide](https://robotframework.org/robotframework/latest/RobotFrameworkUserGuide.html)
 * Read file and compare data with [OperatingSystem](https://robotframework.org/robotframework/latest/libraries/OperatingSystem.html) and [Build in](https://robotframework.org/robotframework/latest/libraries/BuiltIn.html) library
+* [String library](https://robotframework.org/robotframework/latest/libraries/String.html)
 
 ## References
 * [Miro board](https://miro.com/app/board/uXjVPR5C5Is=/?share_link_id=8967769157)
