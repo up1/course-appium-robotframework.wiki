@@ -24,7 +24,7 @@ List of devices
 $adb devices
 ```
 
-## Write test scirpt with Robot framework
+## Write test script with Robot framework
 * [Install Python 3.x](https://www.python.org/)
 * [Robot framework](https://robotframework.org/)
 * [Appium Library](https://github.com/serhatbolsu/robotframework-appiumlibrary)
