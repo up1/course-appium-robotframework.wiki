@@ -11,3 +11,4 @@
 ## Reference websites
 * https://mailosaur.com/
 * https://github.com/Genymobile/scrcpy
+* https://ss64.com/osx/xattr.html
