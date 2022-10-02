@@ -26,6 +26,10 @@ Example for Android
 
 ### [Workshop](https://github.com/up1/course-appium-robotframework/tree/main/workshop)
 * Working with AppiumLibrary
+  * Open Application
+  * Close and Quit application
+  * Selector => id, name, accessibility and XPath
+  * Waiting for element
 * [Robot framework User Guide](https://robotframework.org/robotframework/latest/RobotFrameworkUserGuide.html)
 * Read file and compare data with [OperatingSystem](https://robotframework.org/robotframework/latest/libraries/OperatingSystem.html) and [Build in](https://robotframework.org/robotframework/latest/libraries/BuiltIn.html) library
 
