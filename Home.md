@@ -7,3 +7,6 @@
   "automationName": "UiAutomator2"
 }
 ```
+
+## Reference websites
+* https://mailosaur.com/
