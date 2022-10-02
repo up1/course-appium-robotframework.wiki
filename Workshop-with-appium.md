@@ -9,10 +9,25 @@
 * Android 
 * iOS
 
+Example for Android
+```
+{
+  "platformName": "Android",
+  "app": "path to APK file",
+  "deviceName": "id/name",
+  "automationName": "UiAutomator2"
+}
+```
 
 ## Write test scirpt with Robot framework
+* [Install Python 3.x](https://www.python.org/)
 * [Robot framework](https://robotframework.org/)
 * [Appium Library](https://github.com/serhatbolsu/robotframework-appiumlibrary)
+
+### [Workshop](https://github.com/up1/course-appium-robotframework/tree/main/workshop)
+* Working with AppiumLibrary
+* [Robot framework User Guide](https://robotframework.org/robotframework/latest/RobotFrameworkUserGuide.html)
+* Read file and compare data with [OperatingSystem](https://robotframework.org/robotframework/latest/libraries/OperatingSystem.html) and [Build in](https://robotframework.org/robotframework/latest/libraries/BuiltIn.html) library
 
 ## References
 * [Miro board](https://miro.com/app/board/uXjVPR5C5Is=/?share_link_id=8967769157)
