@@ -5,12 +5,15 @@
 * [Appium Server](https://github.com/appium/appium-desktop)
 * [Appium Inspector](https://github.com/appium/appium-inspector)
 
-## [Capability for Devices](https://appium.io/docs/en/writing-running-appium/caps/)
-* Android 
-* iOS
+## Appium GUI Server
+* Config ANDROID_HOME and JAVA_HOME
 
-Example for Android
+## Appium Inspector
+* [Capability for Devices](https://appium.io/docs/en/writing-running-appium/caps/)
+  * Android 
+  * iOS
 
+### Example for Android
 * Remote Path = '/wd/hub'
 
 ```
