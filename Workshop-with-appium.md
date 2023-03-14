@@ -35,6 +35,11 @@ $adb devices
 * [Robot framework](https://robotframework.org/)
 * [Appium Library](https://github.com/serhatbolsu/robotframework-appiumlibrary)
 
+```
+$pip install --upgrade robotframework
+$pip install --upgrade robotframework-appiumlibrary
+```
+
 ### [Workshop](https://github.com/up1/course-appium-robotframework/tree/main/workshop)
 * Working with AppiumLibrary
   * Open Application
