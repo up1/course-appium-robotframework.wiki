@@ -10,6 +10,9 @@
 * iOS
 
 Example for Android
+
+* Remote Path = '/wd/hub'
+
 ```
 {
   "platformName": "Android",
