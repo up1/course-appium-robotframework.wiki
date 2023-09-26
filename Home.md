@@ -23,6 +23,16 @@ $appium
 **Appium inspector**
 * [Appium inspector](https://github.com/appium/appium-inspector)
 
+Config for Android
+```
+{
+  "platformName": "Android",
+  "appium:app": "/path/to/demo-app/counter.apk",
+  "appium:deviceName": "id/name",
+  "appium:automationName": "UiAutomator2"
+}
+```
+
 **Robot framework**
 ```
 $pip install robotframework -U
