@@ -25,27 +25,20 @@ $appium
 
 **Robot framework**
 ```
-$pip install robotframework
+$pip install robotframework -U
 $robot
 [ ERROR ] Expected at least 1 argument, got 0.
 
 Try --help for usage information.
 ```
 
-
-
-
-## Installation Appium
-* [NodeJS](https://nodejs.org/en)
-
-**Appium doctor**
-
-
-**Appium server**
-
-
-**Appium inspector**
-
+**Install appium library**
+```
+$pip install robotframework-appiumlibrary -U
+$pip list
+robotframework                 6.1.1
+robotframework-appiumlibrary   2.0.0
+```
 
 Let's start with testing ..
 
