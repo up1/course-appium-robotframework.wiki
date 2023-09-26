@@ -1,12 +1,53 @@
-## Capability for Android App
+# Workshop Mobile Testing with Appium and Robot framework
+
+## Installation Robotframework and Appium Library
+* [Python 3](https://www.python.org/)
+
+**Appium doctor**
+* [Appium doctor](https://github.com/appium/appium/tree/master/packages/doctor)
+
 ```
-{
-  "platformName": "Android",
-  "app": "path to APK file",
-  "deviceName": "id/name",
-  "automationName": "UiAutomator2"
-}
+$npm install -g @appium/doctor 
+
+$appium-doctor --android
+$appium-doctor --ios
 ```
+
+**Appium server**
+* [Appium server](https://github.com/appium/appium)
+
+```
+$npm install -g appium
+$appium
+```
+**Appium inspector**
+* [Appium inspector](https://github.com/appium/appium-inspector)
+
+**Robot framework**
+```
+$pip install robotframework
+$robot
+[ ERROR ] Expected at least 1 argument, got 0.
+
+Try --help for usage information.
+```
+
+
+
+
+## Installation Appium
+* [NodeJS](https://nodejs.org/en)
+
+**Appium doctor**
+
+
+**Appium server**
+
+
+**Appium inspector**
+
+
+Let's start with testing ..
 
 ## Reference websites
 * https://mailosaur.com/
