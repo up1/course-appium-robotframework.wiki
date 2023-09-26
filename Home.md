@@ -1,6 +1,6 @@
 # Workshop Mobile Testing with Appium and Robot framework
 
-## Installation Robotframework and Appium Library
+## Installation Robot framework and Appium
 * [Python 3](https://www.python.org/)
 
 **Appium doctor**
