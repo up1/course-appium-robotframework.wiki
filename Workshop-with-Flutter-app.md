@@ -29,12 +29,27 @@ void main() {
 }
 ```
 
-## Start Appium server
+## Run flutter app
 ```
-$appium
+$flutter run
 ```
 
 ## Start Dev Tools to inspect UI (Appium Inspector not support !!)
 ```
 $dart devtools
+```
+
+## Write test case
+
+```
+```
+
+## Start Appium server
+```
+$appium
+```
+
+## Run test
+```
+$robot demo.robot
 ```
