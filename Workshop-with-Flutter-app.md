@@ -14,7 +14,7 @@ $appium driver install --source local .
 ```
 
 
-## Config for Appium Inspector
+## Config for Appium Inspector for Flutter Driver 
 ```
 {
   "platformName": "Android",
@@ -50,12 +50,28 @@ void main() {
 
 ## Run flutter app
 ```
+$flutter doctor
 $flutter run
 ```
 
 ## Start Dev Tools to inspect UI (Appium Inspector not support !!)
 ```
 $dart devtools
+```
+
+## Add key to element for testing
+login_screen.dart
+```
+const Text(
+  'Log In',
+  key: Key('login_text'),
+  style: TextStyle(
+    color: Color(0xFF755DC1),
+    fontSize: 27,
+    fontFamily: 'Poppins',
+    fontWeight: FontWeight.w500,
+  ),
+)
 ```
 
 ## Write test case with Robot framework + [Appium Flutter Library](https://github.com/igortavtib/robotframework-appiumflutterlibrary)
