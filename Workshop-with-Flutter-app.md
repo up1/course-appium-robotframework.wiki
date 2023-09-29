@@ -5,6 +5,16 @@
 $appium driver install --source=npm appium-flutter-driver
 ```
 
+##
+```
+{
+  "platformName": "Android",
+  "appium:app": "path/to/flutter.apk",
+  "appium:deviceName": "emulator-5554",
+  "appium:automationName": "Flutter"
+}
+```
+
 ## Edit Flutter App
 
 Pubspec.yaml
