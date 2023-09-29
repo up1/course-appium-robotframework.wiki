@@ -5,7 +5,16 @@
 $appium driver install --source=npm appium-flutter-driver
 ```
 
-##
+## Install local
+```
+$git clone https://github.com/appium/appium-flutter-driver.git
+$cd appium-flutter-driver/driver
+$npm install
+$appium driver install --source local .
+```
+
+
+## Config for Appium Inspector
 ```
 {
   "platformName": "Android",
