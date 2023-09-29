@@ -3,6 +3,9 @@
 ## Install [Flutter driver for Appium](https://github.com/appium/appium-flutter-driver)
 ```
 $appium driver install --source=npm appium-flutter-driver
+
+# List all drivers
+$appium driver list
 ```
 
 ## Install local
