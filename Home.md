@@ -1,6 +1,6 @@
 # Workshop Mobile Testing with Appium and Robot framework
 
-## Installation Robot framework and Appium
+## Installation Robot framework
 * [Python 3 ขึ้นไป](https://www.python.org/)
 
 ```
@@ -25,7 +25,7 @@ robotframework                 6.1.1
 robotframework-appiumlibrary   2.0.0
 ```
 
-**Appium Doctor**
+## Appium Doctor
 * สำหรับตรวจสอบ software requirement ของ Appium ซึ่งแยกเป็น android และ ios app
   * ติดตั้ง [NodeJS](https://nodejs.org/en)
   * [Appium doctor](https://github.com/appium/appium/tree/master/packages/doctor)
@@ -63,14 +63,14 @@ info AppiumDoctor  ✔ 'bin' subfolder exists under '/Users/somkiatpuisungnoen/.
 info AppiumDoctor ### Diagnostic for necessary dependencies completed, no fix needed. ###
 ```
 
-**Appium server**
+## Appium server 
 * [Appium server](https://github.com/appium/appium)
 
 ```
 $npm install -g appium
 $appium
 ```
-**Appium inspector**
+## Appium inspector
 * [Appium inspector](https://github.com/appium/appium-inspector)
 
 Config for Android
