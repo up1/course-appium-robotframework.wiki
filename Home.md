@@ -92,6 +92,16 @@ Config for Android
 $appium-doctor --ios
 ```
 
+### สำหรับ flutter จะต้องติดตั้ง
+* [Flutter](https://docs.flutter.dev/get-started/install)
+
+การสร้างและ run flutter project
+```
+$flutter create demo01
+$cd demo01
+$flutter run
+```
+
 Let's start with testing ..
 
 ## Reference websites
