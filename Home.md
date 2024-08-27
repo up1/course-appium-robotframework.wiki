@@ -84,6 +84,14 @@ Config for Android
 }
 ```
 
+### สำหรับ iOS app จะต้องติดตั้ง
+* XCode สำหรับการ run และสร้าง simulator
+
+ตรวจสอบด้วยคำสั่ง
+```
+$appium-doctor --ios
+```
+
 Let's start with testing ..
 
 ## Reference websites
