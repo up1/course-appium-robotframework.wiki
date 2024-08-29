@@ -1,5 +1,6 @@
 ## Workshop with Appium
 * Android
+* iOS
 
 ## List of software
 * [Android studio](https://developer.android.com/studio)
