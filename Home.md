@@ -83,6 +83,10 @@ Config for Android
   "appium:automationName": "UiAutomator2"
 }
 ```
+### สำหรับ Android app จะต้องติดตั้ง
+* [Android Studio](https://developer.android.com/studio)
+  * ทำการสร้าง project และ Run app ได้
+
 
 ### สำหรับ iOS app จะต้องติดตั้ง
 * XCode สำหรับการ run และสร้าง simulator
