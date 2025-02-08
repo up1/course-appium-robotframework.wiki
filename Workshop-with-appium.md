@@ -35,9 +35,10 @@ $appium driver list
 - chromium [not installed]
 ```
 
-### Install [UIAutomator2](https://appium.io/docs/en/latest/quickstart/uiauto2-driver/) for Android App
+### Install [UIAutomator2](https://appium.io/docs/en/latest/quickstart/uiauto2-driver/) and [Espresso](https://github.com/appium/appium-espresso-driver) for Android App
 ```
 $appium driver install uiautomator2
+$appium driver install espresso
 ```
 
 ### Check Appium :: ready ?
