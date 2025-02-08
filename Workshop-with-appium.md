@@ -2,14 +2,52 @@
 * Android
 * iOS
 
-## List of softwares
+### List of softwares
 * [NodeJS](https://nodejs.org/en)
 * [Android studio](https://developer.android.com/studio)
-* [Appium Server](https://github.com/appium/appium-desktop)
+* [Appium Server](https://appium.io/docs/en/latest/quickstart/install/)
 * [Appium Inspector](https://github.com/appium/appium-inspector)
 
-## Appium GUI Server
+## 1. Appium Server with Android app
 * Config ANDROID_HOME and JAVA_HOME
+
+```
+$npm install -g appium
+$appium -v
+2.15.0
+```
+
+List of drivers
+```
+$appium driver list
+
+✔ Listing available drivers
+- xcuitest@4.35.0 [installed (npm)]
+- flutter@2.9.2 [installed (npm)]
+- uiautomator2@3.10.0 [installed (npm)]
+- espresso [not installed]
+- mac2 [not installed]
+- windows [not installed]
+- safari [not installed]
+- gecko [not installed]
+- chromium [not installed]
+```
+
+Install [UIAutomator2](https://appium.io/docs/en/latest/quickstart/uiauto2-driver/) for Android App
+```
+$appium driver install uiautomator2
+```
+
+Check Appium :: ready ?
+```
+$appium driver doctor uiautomator2
+```
+
+Start Appium server
+```
+$appium
+```
+
 
 ## Appium Inspector
 * [Capability for Devices](https://appium.io/docs/en/writing-running-appium/caps/)
@@ -33,7 +71,7 @@ List of devices
 $adb devices
 ```
 
-## Write test script with Robot framework
+## 2. Write test script with Robot framework
 * [Install Python 3.x](https://www.python.org/)
 * [Robot framework](https://robotframework.org/)
 * [Appium Library](https://github.com/serhatbolsu/robotframework-appiumlibrary)
