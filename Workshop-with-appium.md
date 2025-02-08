@@ -46,6 +46,12 @@ $appium driver doctor uiautomator2
 Start Appium server
 ```
 $appium
+
+[Appium] Welcome to Appium v2.15.0 (REV 552db40622bb7a82d9c6d67d2d6bcf3694b47e30)
+[Appium] The autodetected Appium home path: /Users/somkiatpuisungnoen/.appium
+[Appium] Attempting to load driver xcuitest...
+[Appium] Attempting to load driver flutter...
+[Appium] Attempting to load driver uiautomator2...
 ```
 
 
