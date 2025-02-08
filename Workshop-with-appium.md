@@ -138,11 +138,17 @@ Success with login
     ...    appium:connectHardwareKeyboard=${True}
     
     ${el1} =    Set Variable     android=new UiSelector().resourceId("testTagLoginName")
+    Wait Until Page Contains Element    xpath=//android.widget.EditText[@resource-id="testTagLoginName"]
+    Wait Until Page Contains Element    xpath=//*[@resource-id="testTagLoginName"]
+    Wait Until Element Is Visible    ${el1}
     Click Element    ${el1}
     Input Text    ${el1}    somkiat@xxx.com
     Hide Keyboard
 
     ${el2} =    Set Variable     android=new UiSelector().resourceId("testTagLoginPassword")
+    Wait Until Page Contains Element    xpath=//android.widget.EditText[@resource-id="testTagLoginPassword"]
+    Wait Until Page Contains Element    xpath=//*[@resource-id="testTagLoginPassword"]
+    Wait Until Element Is Visible    ${el2}
     Click Element    ${el2}
     Input Text    ${el2}    mypassword
     Hide Keyboard
