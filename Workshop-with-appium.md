@@ -76,9 +76,9 @@ $appium
 ```
 {
   "platformName": "Android",
-  "app": "path to APK file",
-  "deviceName": "id/name",
-  "automationName": "UiAutomator2"
+  "appium:app": "/Users/somkiatpuisungnoen/data/slide/appium/2025/app-login-debug.apk",
+  "appium:deviceName": "emulator-5554",
+  "appium:automationName": "UiAutomator2"
 }
 ```
 
@@ -118,5 +118,31 @@ $pip install --upgrade robotframework-appiumlibrary
 * Read file and compare data with [OperatingSystem](https://robotframework.org/robotframework/latest/libraries/OperatingSystem.html) and [Build in](https://robotframework.org/robotframework/latest/libraries/BuiltIn.html) library
 * [String library](https://robotframework.org/robotframework/latest/libraries/String.html)
 
-## References
-* [Miro board](https://miro.com/app/board/uXjVPR5C5Is=/?share_link_id=8967769157)
+### Example test case
+```
+*** Settings ***
+Library           AppiumLibrary
+Test Teardown     Close Application
+
+*** Test Cases ***
+Success with login
+    Open Application    http://127.0.0.1:4723    
+    ...    platformName=Android   
+    ...    appium:app=/Users/somkiatpuisungnoen/data/slide/appium/2025/app-login-debug-id.apk    
+    ...    appium:deviceName=emulator-5554    
+    ...    appium:automationName=UiAutomator2    
+    ...    appium:ensureWebviewsHavePages=${True}    
+    ...    appium:nativeWebScreenshot=${True}    
+    ...    appium:newCommandTimeout=${3600}    
+    ...    appium:connectHardwareKeyboard=${True}
+    
+    ${el1} =    Set Variable     android=new UiSelector().resourceId("testTagLoginName")
+    Click Element    ${el1}
+    Input Text    ${el1}    somkiat@xxx.com
+    Hide Keyboard
+
+    ${el2} =    Set Variable     android=new UiSelector().resourceId("testTagLoginPassword")
+    Click Element    ${el2}
+    Input Text    ${el2}    mypassword
+    Hide Keyboard
+```
