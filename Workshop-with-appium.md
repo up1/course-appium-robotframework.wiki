@@ -46,6 +46,8 @@ $appium driver doctor uiautomator2
 ```
 
 ### Optional tools
+* [Bundle tools](https://github.com/google/bundletool/releases/)
+
 ```
 $npm install -g ffmpeg
 $npm install -g mjpeg-consumer
