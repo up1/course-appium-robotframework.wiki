@@ -92,6 +92,8 @@ $adb devices
 * Wait
 
 ```
+$appium plugin list
+
 $appium plugin install --source=npm appium-interceptor
 $appium plugin install --source=npm appium-wait-plugin
 ```
