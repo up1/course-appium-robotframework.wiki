@@ -11,13 +11,15 @@
 ## 1. Appium Server with Android app
 * Config ANDROID_HOME and JAVA_HOME
 
+
+### Install appium server
 ```
 $npm install -g appium
 $appium -v
 2.15.0
 ```
 
-List of drivers
+### List of drivers
 ```
 $appium driver list
 
@@ -33,17 +35,23 @@ $appium driver list
 - chromium [not installed]
 ```
 
-Install [UIAutomator2](https://appium.io/docs/en/latest/quickstart/uiauto2-driver/) for Android App
+### Install [UIAutomator2](https://appium.io/docs/en/latest/quickstart/uiauto2-driver/) for Android App
 ```
 $appium driver install uiautomator2
 ```
 
-Check Appium :: ready ?
+### Check Appium :: ready ?
 ```
 $appium driver doctor uiautomator2
 ```
 
-Start Appium server
+### Optional tools
+```
+$npm install -g ffmpeg
+$npm install -g mjpeg-consumer
+```
+
+### Start Appium server
 ```
 $appium
 
