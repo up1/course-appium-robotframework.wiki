@@ -55,7 +55,7 @@ $appium
 ```
 
 
-## Appium Inspector
+## 2. Appium Inspector
 * [Capability for Devices](https://appium.io/docs/en/writing-running-appium/caps/)
   * Android 
   * iOS
@@ -77,7 +77,7 @@ List of devices
 $adb devices
 ```
 
-## 2. Write test script with Robot framework
+## 3. Write test script with Robot framework
 * [Install Python 3.x](https://www.python.org/)
 * [Robot framework](https://robotframework.org/)
 * [Appium Library](https://github.com/serhatbolsu/robotframework-appiumlibrary)
