@@ -77,7 +77,16 @@ List of devices
 $adb devices
 ```
 
-## 3. Write test script with Robot framework
+## 3. Install plugins
+* Interceptor
+* Wait
+
+```
+$appium plugin install --source=npm appium-interceptor
+$appium plugin install --source=npm appium-wait-plugin
+```
+
+## 4. Write test script with Robot framework
 * [Install Python 3.x](https://www.python.org/)
 * [Robot framework](https://robotframework.org/)
 * [Appium Library](https://github.com/serhatbolsu/robotframework-appiumlibrary)
