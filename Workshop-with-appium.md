@@ -2,7 +2,8 @@
 * Android
 * iOS
 
-## List of software
+## List of softwares
+* [NodeJS](https://nodejs.org/en)
 * [Android studio](https://developer.android.com/studio)
 * [Appium Server](https://github.com/appium/appium-desktop)
 * [Appium Inspector](https://github.com/appium/appium-inspector)
