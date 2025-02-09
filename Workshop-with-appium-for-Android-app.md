@@ -1,6 +1,5 @@
-## Workshop with Appium
+## Workshop with appium for Android app
 * Android
-* iOS
 
 ### List of softwares
 * [NodeJS](https://nodejs.org/en)
