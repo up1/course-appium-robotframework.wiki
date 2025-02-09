@@ -71,7 +71,7 @@ $appium
   * iOS
 
 ### Example for Android
-* Remote Path = '/wd/hub'
+* Remote Path = ''
 
 ```
 {
