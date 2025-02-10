@@ -1,6 +1,7 @@
 # Workshop with iOS app
 
 ## 1. Start appium server
+* [Appium server commands](https://appium.io/docs/en/latest/cli/args/)
 
 Install driver :: [XCUITest](https://github.com/appium/appium-xcuitest-driver)
 ```
