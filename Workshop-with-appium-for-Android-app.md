@@ -12,6 +12,7 @@
 
 
 ### Install appium server
+* [Appium server commands](https://appium.io/docs/en/latest/cli/args/)
 ```
 $npm install -g appium
 $appium -v
