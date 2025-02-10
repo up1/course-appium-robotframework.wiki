@@ -1,4 +1,13 @@
+# Workshop with iOS app
+
 ## 1. Start appium server
+
+Install driver :: [XCUITest](https://github.com/appium/appium-xcuitest-driver)
+```
+$appium driver list
+$appium driver install xcuitest
+```
+
 ```
 $appium --allow-cors
 ```
