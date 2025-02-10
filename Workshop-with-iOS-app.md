@@ -13,6 +13,7 @@ $appium --allow-cors
 ```
 
 ## 2. Access to appium server with Appium Inspector
+* [Appium Desired Capabilities](https://appium.github.io/appium.io/docs/en/writing-running-appium/caps/)
 ```
 {
   "platformName": "iOS",
