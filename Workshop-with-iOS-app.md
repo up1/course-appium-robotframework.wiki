@@ -56,3 +56,28 @@ struct ContentView: View {
     ContentView()
 }
 ``` 
+
+## 4. Write test case with Robotframework
+```
+*** Settings ***
+Library           AppiumLibrary
+Test Teardown     Close Application
+
+*** Test Cases ***
+Test Case Name
+    Open Application    http://127.0.0.1:4723    
+    ...    platformName=iOS    
+    ...    appium:deviceName=iPhone 15 Pro    
+    ...    appium:platformVersion=17.5    
+    ...    appium:automationName=XCUITest    
+    ...    appium:bundleId=dev.xyz    
+    ...    appium:connectionRetryTimeout=${60000}    
+    ...    appium:noReset=${True}    
+    ...    appium:includeSafariInWebviews=${True}    
+    ...    appium:newCommandTimeout=${3600}    
+    ...    appium:connectHardwareKeyboard=${True}
+
+    ${el1} =    Set Variable     accessibility_id=hello_text
+    Wait Until Page Contains Element    ${el1}
+    Element Text Should Be    ${el1}    Hello, world!
+```
