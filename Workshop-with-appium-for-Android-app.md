@@ -19,6 +19,8 @@ $appium -v
 ```
 
 ### List of drivers
+
+Android
 ```
 $appium driver list
 
@@ -32,6 +34,11 @@ $appium driver list
 - safari [not installed]
 - gecko [not installed]
 - chromium [not installed]
+```
+
+iOS
+```
+$xcrun xctrace list devices
 ```
 
 ### Install [UIAutomator2](https://appium.io/docs/en/latest/quickstart/uiauto2-driver/) and [Espresso](https://github.com/appium/appium-espresso-driver) for Android App
