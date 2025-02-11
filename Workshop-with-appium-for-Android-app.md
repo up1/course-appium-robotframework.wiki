@@ -90,6 +90,15 @@ $appium
 }
 ```
 
+```
+{
+  "platformName": "Android",
+  "appium:automationName": "UiAutomator2",
+  "appium:appPackage": "com.demo.mylogin"
+}
+
+```
+
 List of devices
 ```
 $adb devices
